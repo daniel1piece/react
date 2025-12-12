@@ -124,3 +124,23 @@ body {
 	@apply block text-3xl font-bold mb-20 uppercase;
 }
 
+.footer {
+	@apply w-full h-full flex justify-around bg-blue-900 p-5;
+}
+
+.group-title,
+.group-link-element {
+	@apply mb-2;
+}
+
+.group-title {
+	@apply text-white font-bold p-3 text-xl;
+}
+
+.group-link-list {
+	@apply flex flex-col items-center;
+}
+
+.group-link-element {
+	@apply hover:bg-violet-600 rounded-lg w-30 p-3;
+}

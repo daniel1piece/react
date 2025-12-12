@@ -6,6 +6,7 @@ import Sidebar from '../design/Sidebar';
 import Header from '../components/main/header';
 import ServicesSection from '../content/home/ServicesSection';
 import ContactSection from '../content/home/ContactSection';
+import Footer from '../design/Footer';
 
 import 'aos/dist/aos.css';
 
@@ -40,9 +41,7 @@ export function Welcome() {
 			</main>
 
 			{/* Footer (Pie de página) */}
-			<footer>
-				Pie de página
-			</footer>
+			<Footer />
 		</>
 	);
 };
